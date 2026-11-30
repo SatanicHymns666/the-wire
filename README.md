@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily automated sweep of breaking news events from around the world. Every day, it goes looking for what broke, what fell, what burned, what flooded, and what otherwise came apart. It writes it down. That's the job.
+The Feed is a daily automated news sweep. Every day, a system goes looking for what the world did to itself — earthquakes, floods, wildfires, infrastructure failures, aviation crashes, maritime disasters, mass violence, public space incidents, political upheaval, economic collapse, disease outbreaks, space events, unexplained phenomena. Thirteen categories. No filter. No priority ranking. Just the sweep.
 
-Each file is a dated snapshot organized by category: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, and Unexplained. Inside each category: headlines, keywords, source name, and a direct link. The data stays clean. Other systems read these files. The format holds.
+Each file is a dated snapshot. Headlines, keywords, the source that reported it, and the link. The format is consistent because other systems read it. The voice between the data blocks is not.
 
-The Feed does not analyze. It does not predict. It does not assign blame or draw conclusions. It witnesses. The day was heavy or it wasn't. The file will be long or it won't. Neither outcome is good or bad. That's not the job. The job is to look, and write it down.
+The world breaks something every day. Some days it breaks a lot at once. Some days the list is thin in a way that makes you suspicious of the quiet. This system runs either way, every day, whether anyone is watching or not.
 
-This is an automated system. It runs daily. Each collection covers approximately 24 hours of global events across all categories and captures whatever the search indices surfaced. It is not comprehensive. The world produces more chaos than any single sweep catches. Consider this the floor, not the ceiling.
+It doesn't predict. It doesn't editorialize. It records. The world provides the material.
 
 ## Latest Feed
 
-[2026-11-29] — 7 entries
-[feed/2026-11-29.md](feed/2026-11-29.md)
+[2026-11-30] — 13 entries
+[feed/2026-11-30.md](feed/2026-11-30.md)
 
 ## Archive
 
