@@ -10,8 +10,8 @@ Nothing in here is prediction. Nothing in here is interpretation. The world brea
 
 ## Latest Feed
 
-[2026-12-01] — 5 entries
-[feed/2026-12-01.md](feed/2026-12-01.md)
+[2026-12-02] — 18 entries
+[feed/2026-12-02.md](feed/2026-12-02.md)
 
 ## Archive
 
