@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed runs every day. It searches for disasters, emergencies, failures, and anomalies across the planet and writes them down. No editorializing. No agenda. No filter for significance. It casts wide and records what it finds.
+The Feed is a daily automated news sweep. It runs once a day, pulls headlines from across thirteen categories — earthquakes, floods, storms, infrastructure failures, aviation incidents, maritime disasters, violence, mass gatherings, political events, economic shocks, disease outbreaks, space events, and unexplained phenomena — and writes them down. No filter. No ranking. No editorial line. The world breaks things and The Feed writes it down.
 
-Each daily file is a snapshot of what the world did to itself in a 24-hour window. Headlines, keywords, source, and link — organized by category. Earth. Water. Sky. Infrastructure. Aviation. Maritime. Violence. Public Spaces. Political. Economic. Health. Space. Unexplained. If a category is empty, that gets recorded too. The absence is data.
+Each daily file is a dated snapshot. Every entry carries a headline, a set of extracted keywords, the source, and the URL. The format is clean and parseable because other systems read it. The file is the record. The record is the point.
 
-This is an automated system. It runs whether anything happens or not. It doesn't decide what matters. It doesn't rank suffering. It doesn't comfort. It documents. The world breaks things and The Feed writes it down. That's the whole job.
+This runs automatically. No one is watching it happen. It collects, it organizes, it commits. When the day is quiet, it notes the silence. When it isn't, it notes that too. The tone shifts as the list grows. By the end of a heavy day, the pen is shaking. That is intentional.
 
-The archive grows daily and is never deleted. Each file stands on its own as a record of one day. Nothing is cleaned up after the fact.
+Nothing is deleted. Every file stays. The archive grows. The world keeps providing material.
 
 ## Latest Feed
 
-[2026-12-03] — 10 entries
-[feed/2026-12-03.md](feed/2026-12-03.md)
+[2026-12-04] — 11 entries
+[feed/2026-12-04.md](feed/2026-12-04.md)
 
 ## Archive
 
