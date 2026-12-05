@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily automated news sweep. It runs once a day, pulls headlines from across thirteen categories — earthquakes, floods, storms, infrastructure failures, aviation incidents, maritime disasters, violence, mass gatherings, political events, economic shocks, disease outbreaks, space events, and unexplained phenomena — and writes them down. No filter. No ranking. No editorial line. The world breaks things and The Feed writes it down.
+The Feed is a daily automated sweep of the world's breakage. No filter. No agenda. Just the net cast over what the planet did to itself in the last 24 hours and the clerk who had to write it down.
 
-Each daily file is a dated snapshot. Every entry carries a headline, a set of extracted keywords, the source, and the URL. The format is clean and parseable because other systems read it. The file is the record. The record is the point.
+Every day, the system pulls news across thirteen categories: earthquakes, floods, storms, infrastructure failures, aviation accidents, maritime disasters, violence, public safety incidents, political upheaval, economic collapse, disease outbreaks, space events, and unexplained phenomena. Each file is organized by category, with headlines, keywords, source, and a link. No editorial. No spin. What was collected is what's here.
 
-This runs automatically. No one is watching it happen. It collects, it organizes, it commits. When the day is quiet, it notes the silence. When it isn't, it notes that too. The tone shifts as the list grows. By the end of a heavy day, the pen is shaking. That is intentional.
+Each file is a dated snapshot. The system runs whether or not anything happened. On busy days the categories fill fast and the clerk loses composure somewhere around Health. On quiet days the silence gets its own record. Both are logged the same way.
 
-Nothing is deleted. Every file stays. The archive grows. The world keeps providing material.
+This is not analysis. It doesn't tell you what to feel or what matters. It tells you what was collected and when. The world breaks things and this system writes it down. That's the whole job.
 
 ## Latest Feed
 
-[2026-12-04] — 11 entries
-[feed/2026-12-04.md](feed/2026-12-04.md)
+[2026-12-05] — 16 entries
+[feed/2026-12-05.md](feed/2026-12-05.md)
 
 ## Archive
 
