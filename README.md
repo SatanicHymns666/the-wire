@@ -1,17 +1,19 @@
 # The Feed
 
-The Feed is a daily automated sweep of the world's breakage. No filter. No agenda. Just the net cast over what the planet did to itself in the last 24 hours and the clerk who had to write it down.
+The world breaks things. The Feed writes them down.
 
-Every day, the system pulls news across thirteen categories: earthquakes, floods, storms, infrastructure failures, aviation accidents, maritime disasters, violence, public safety incidents, political upheaval, economic collapse, disease outbreaks, space events, and unexplained phenomena. Each file is organized by category, with headlines, keywords, source, and a link. No editorial. No spin. What was collected is what's here.
+This is a daily automated news sweep across thirteen categories: earth, water, sky, infrastructure, aviation, maritime, violence, public spaces, political, economic, health, space, and unexplained. It runs once a day, pulls current news from across all of them, strips out the noise, and logs what's left — headlines, keywords, source, and a link. No analysis. No trend pieces. No takes. Just what happened, where it happened, and what you'd need to search if you wanted to know more.
 
-Each file is a dated snapshot. The system runs whether or not anything happened. On busy days the categories fill fast and the clerk loses composure somewhere around Health. On quiet days the silence gets its own record. Both are logged the same way.
+Each file is a dated snapshot. The data blocks are clean and structured — parseable by other systems, readable by people. Between the categories, the clerk doing the filing notices what they're filing. That's not journalism. That's what happens when you write down enough things in a row and the weight of the day lands between entries. The cascade commentary is intentional. It accumulates. It is not the same at the end of the file as it was at the beginning.
 
-This is not analysis. It doesn't tell you what to feel or what matters. It tells you what was collected and when. The world breaks things and this system writes it down. That's the whole job.
+The Feed does not editorialize about what things mean. It does not predict. It does not comfort. It does not cheer. It records. If the world has a bad day, the file is long. If the world has a quiet day, the file is suspicious about it.
+
+New files are committed daily to the `feed/` directory. The archive is never deleted.
 
 ## Latest Feed
 
-[2026-12-05] — 16 entries
-[feed/2026-12-05.md](feed/2026-12-05.md)
+[2026-12-06] — 26 entries
+[feed/2026-12-06.md](feed/2026-12-06.md)
 
 ## Archive
 
