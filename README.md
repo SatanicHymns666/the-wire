@@ -1,19 +1,17 @@
 # The Feed
 
-The world breaks things. The Feed writes them down.
+The Feed is a daily automated news sweep. It runs once a day, casts wide, and writes down what it finds. No filter for importance. No editorial line. The world breaks things and The Feed writes it down.
 
-This is a daily automated news sweep across thirteen categories: earth, water, sky, infrastructure, aviation, maritime, violence, public spaces, political, economic, health, space, and unexplained. It runs once a day, pulls current news from across all of them, strips out the noise, and logs what's left — headlines, keywords, source, and a link. No analysis. No trend pieces. No takes. Just what happened, where it happened, and what you'd need to search if you wanted to know more.
+Each daily file is a dated snapshot organized by category: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. Every entry carries a headline, extracted keywords, the source outlet, and a direct link. The data is clean and structured. Other systems can read it. Humans can read it too, though they may wish they hadn't.
 
-Each file is a dated snapshot. The data blocks are clean and structured — parseable by other systems, readable by people. Between the categories, the clerk doing the filing notices what they're filing. That's not journalism. That's what happens when you write down enough things in a row and the weight of the day lands between entries. The cascade commentary is intentional. It accumulates. It is not the same at the end of the file as it was at the beginning.
+This is not a news service. It is not analysis. It is not predictions. It is a record. The world generates a constant stream of disasters, collapses, outbreaks, and incidents across every category every day. Most of them don't make the front page. Most of them don't need to. They happened. They're in the file. That's enough.
 
-The Feed does not editorialize about what things mean. It does not predict. It does not comfort. It does not cheer. It records. If the world has a bad day, the file is long. If the world has a quiet day, the file is suspicious about it.
-
-New files are committed daily to the `feed/` directory. The archive is never deleted.
+The system runs daily and stores each collection in the `feed/` directory, named by date. Files are never deleted. The archive goes back to May 2026 and grows by one file a day. If you're looking for something, it's probably in there.
 
 ## Latest Feed
 
-[2026-12-06] — 26 entries
-[feed/2026-12-06.md](feed/2026-12-06.md)
+[2026-12-07] — 13 entries
+[feed/2026-12-07.md](feed/2026-12-07.md)
 
 ## Archive
 
