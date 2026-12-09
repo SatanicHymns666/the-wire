@@ -10,8 +10,8 @@ The system runs daily and stores each collection in the `feed/` directory, named
 
 ## Latest Feed
 
-[2026-12-08] — 10 entries
-[feed/2026-12-08.md](feed/2026-12-08.md)
+[2026-12-09] — 30 entries
+[feed/2026-12-09.md](feed/2026-12-09.md)
 
 ## Archive
 
