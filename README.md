@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily automated news sweep. It runs once a day, casts wide, and writes down what it finds. No filter for importance. No editorial line. The world breaks things and The Feed writes it down.
+The world breaks things every day. Earthquakes, floods, crashes, outbreaks, collapses, attacks — constant, overlapping, mostly unremarked upon. The Feed collects them. It doesn't editorialize. It doesn't rank. It doesn't decide what matters. It just shows up and writes it down.
 
-Each daily file is a dated snapshot organized by category: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. Every entry carries a headline, extracted keywords, the source outlet, and a direct link. The data is clean and structured. Other systems can read it. Humans can read it too, though they may wish they hadn't.
+Each entry is a date. Each date is a sweep across thirteen categories: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, and Unexplained. For every item that crosses the wire, the entry records the headline, a set of raw keywords, the source, and the link. No summaries. No opinions. Just the atoms of what happened, organized so something else can read them later.
 
-This is not a news service. It is not analysis. It is not predictions. It is a record. The world generates a constant stream of disasters, collapses, outbreaks, and incidents across every category every day. Most of them don't make the front page. Most of them don't need to. They happened. They're in the file. That's enough.
+This runs automatically, once a day. The collection happens, the file gets written, and the archive grows. Nothing gets deleted. If a category came up empty, it says so. If the day was quiet, the file is short. If the day was not quiet, the file is longer. The world decides the length.
 
-The system runs daily and stores each collection in the `feed/` directory, named by date. Files are never deleted. The archive goes back to May 2026 and grows by one file a day. If you're looking for something, it's probably in there.
+The Feed is not a news service. It is not a digest. It is a ledger. The world makes entries. This system records them.
 
 ## Latest Feed
 
-[2026-12-09] — 30 entries
-[feed/2026-12-09.md](feed/2026-12-09.md)
+[2026-12-10] — 10 entries
+[feed/2026-12-10.md](feed/2026-12-10.md)
 
 ## Archive
 
