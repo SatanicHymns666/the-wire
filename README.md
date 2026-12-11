@@ -1,17 +1,17 @@
 # The Feed
 
-The world breaks things every day. Earthquakes, floods, crashes, outbreaks, collapses, attacks — constant, overlapping, mostly unremarked upon. The Feed collects them. It doesn't editorialize. It doesn't rank. It doesn't decide what matters. It just shows up and writes it down.
+The Feed is a daily automated news sweep. Every day, an automated system searches for headlines across thirteen categories of natural and human-made disaster, geopolitical upheaval, infrastructure failure, and phenomena that resist easy explanation. It records what it finds without filtering for relevance, significance, or outcome. If the world broke something, it's in here.
 
-Each entry is a date. Each date is a sweep across thirteen categories: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, and Unexplained. For every item that crosses the wire, the entry records the headline, a set of raw keywords, the source, and the link. No summaries. No opinions. Just the atoms of what happened, organized so something else can read them later.
+Each daily file is a dated snapshot. Headlines are organized by category with source name, keywords extracted from the article, and a direct link. The categories cover the full range: earth moving underfoot, water misbehaving, skies doing what skies do in extremis, infrastructure failing, things falling from the sky or out of the air, the ocean taking what it wants, violence, disruption of public spaces, political crises, economic breakdowns, health emergencies, space events, and a category for things that don't fit anywhere else. Categories with no results on a given day say so.
 
-This runs automatically, once a day. The collection happens, the file gets written, and the archive grows. Nothing gets deleted. If a category came up empty, it says so. If the day was quiet, the file is short. If the day was not quiet, the file is longer. The world decides the length.
+The system does not analyze. It does not predict. It does not assign meaning. It records. The world breaks things and this system writes them down. If you want to know what the planet did to itself on a given day, check the file for that date. Some days are heavy. Some days are suspiciously quiet. The file will tell you which kind it was.
 
-The Feed is not a news service. It is not a digest. It is a ledger. The world makes entries. This system records them.
+This is an automated system running daily. Each file is named by UTC collection date. The archive is permanent.
 
 ## Latest Feed
 
-[2026-12-10] — 10 entries
-[feed/2026-12-10.md](feed/2026-12-10.md)
+[2026-12-11] — 21 entries  
+[feed/2026-12-11.md](feed/2026-12-11.md)
 
 ## Archive
 
