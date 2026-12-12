@@ -1,17 +1,19 @@
 # The Feed
 
-The Feed is a daily automated news sweep. Every day, an automated system searches for headlines across thirteen categories of natural and human-made disaster, geopolitical upheaval, infrastructure failure, and phenomena that resist easy explanation. It records what it finds without filtering for relevance, significance, or outcome. If the world broke something, it's in here.
+The Feed is a daily automated news sweep. It runs once a day, searches across thirteen categories of events, and writes down what it finds. That's the whole job.
 
-Each daily file is a dated snapshot. Headlines are organized by category with source name, keywords extracted from the article, and a direct link. The categories cover the full range: earth moving underfoot, water misbehaving, skies doing what skies do in extremis, infrastructure failing, things falling from the sky or out of the air, the ocean taking what it wants, violence, disruption of public spaces, political crises, economic breakdowns, health emergencies, space events, and a category for things that don't fit anywhere else. Categories with no results on a given day say so.
+Each file is a dated snapshot: headlines, keywords, source names, and links, organized by category. Earth. Water. Sky. Infrastructure. Aviation. Maritime. Violence. Public Spaces. Political. Economic. Health. Space. Unexplained. The world breaks things in all of these categories simultaneously, and The Feed doesn't rank them. It just lists them. The headlines stay factual. The links go where they go.
 
-The system does not analyze. It does not predict. It does not assign meaning. It records. The world breaks things and this system writes them down. If you want to know what the planet did to itself on a given day, check the file for that date. Some days are heavy. Some days are suspiciously quiet. The file will tell you which kind it was.
+The system does not predict. It does not analyze. It does not explain what anything means. It witnesses. Some days are heavy. Some days are quiet in ways that feel like a held breath. Both get filed the same way.
 
-This is an automated system running daily. Each file is named by UTC collection date. The archive is permanent.
+New entries only. Duplicates are stripped against the previous day's file. The count at the top of each file is the number of things that happened today that weren't already in yesterday's file. The timestamps are UTC. The categories are the same every day.
+
+This runs whether or not anyone is watching.
 
 ## Latest Feed
 
-[2026-12-11] — 21 entries  
-[feed/2026-12-11.md](feed/2026-12-11.md)
+[2026-12-12] — 9 entries  
+[feed/2026-12-12.md](feed/2026-12-12.md)
 
 ## Archive
 
