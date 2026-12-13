@@ -1,19 +1,17 @@
 # The Feed
 
-The Feed is a daily automated news sweep. It runs once a day, searches across thirteen categories of events, and writes down what it finds. That's the whole job.
+The Feed is a daily automated news sweep. It runs once a day, searches across thirteen categories of human and planetary activity, and writes down what it finds. It does not analyze. It does not predict. It does not comfort. It collects.
 
-Each file is a dated snapshot: headlines, keywords, source names, and links, organized by category. Earth. Water. Sky. Infrastructure. Aviation. Maritime. Violence. Public Spaces. Political. Economic. Health. Space. Unexplained. The world breaks things in all of these categories simultaneously, and The Feed doesn't rank them. It just lists them. The headlines stay factual. The links go where they go.
+Each file is a dated snapshot — a single day's record of earthquakes, floods, fires, crashes, outbreaks, violence, and whatever else the world produced before midnight UTC. Headlines, keywords, source, and links. No context beyond what the reporting provides. The cascade commentary is the clerk losing composure. The data is clean.
 
-The system does not predict. It does not analyze. It does not explain what anything means. It witnesses. Some days are heavy. Some days are quiet in ways that feel like a held breath. Both get filed the same way.
+The categories are fixed: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. If a category had nothing on a given day, the file says so. The silence is part of the record.
 
-New entries only. Duplicates are stripped against the previous day's file. The count at the top of each file is the number of things that happened today that weren't already in yesterday's file. The timestamps are UTC. The categories are the same every day.
-
-This runs whether or not anyone is watching.
+This is an automated system. It does not have opinions about what matters. It does not decide what belongs. It searches, deduplicates, and writes. The world breaks things and this system writes them down.
 
 ## Latest Feed
 
-[2026-12-12] — 9 entries  
-[feed/2026-12-12.md](feed/2026-12-12.md)
+[2026-12-13] — 8 entries  
+[feed/2026-12-13.md](feed/2026-12-13.md)
 
 ## Archive
 
