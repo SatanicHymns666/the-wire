@@ -1,17 +1,19 @@
 # The Feed
 
-The world breaks things every day. Most of it goes unrecorded. This is an automated system that runs daily and writes it down.
+The Feed is a daily automated news sweep. It runs every morning before anyone's paying attention. It searches, collects, categorizes, and records. It doesn't editorialize. It doesn't rank by importance. It doesn't decide what matters.
 
-Each run sweeps for news across thirteen categories: earth events, water, sky, infrastructure, aviation, maritime, violence, public spaces, politics, economy, health, space, and the unexplained. What gets found gets logged. What doesn't get found gets noted. The silence is part of the record too.
+The world breaks things. This writes them down.
 
-Each file is a dated snapshot — headlines, keywords, source, link, one entry per line. Organized. Parseable. The format doesn't editorialize. It just holds the shape of the day. Other systems can read it. So can you.
+Each file is a dated snapshot — organized by category, formatted with headlines, keywords, source, and links. The categories are fixed: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. If something happened and it fits, it's in here. If nothing happened in a category, it says so. The absence is also data.
 
-This runs whether the news is heavy or quiet. It doesn't rank. It doesn't filter for relevance. Relevance is a luxury for people who get to decide what matters. This just collects.
+This is not a news site. It's a ledger. The entries don't have opinions. The machine that files them does, occasionally, but it keeps that to the margins.
+
+It runs. It records. It commits. That's the whole job.
 
 ## Latest Feed
 
-[2026-12-14] — 13 entries
-[feed/2026-12-14.md](feed/2026-12-14.md)
+[2026-12-15] — 14 entries
+[feed/2026-12-15.md](feed/2026-12-15.md)
 
 ## Archive
 
