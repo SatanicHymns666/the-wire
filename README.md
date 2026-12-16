@@ -1,19 +1,17 @@
 # The Feed
 
-The Feed is a daily automated news sweep. It runs every morning before anyone's paying attention. It searches, collects, categorizes, and records. It doesn't editorialize. It doesn't rank by importance. It doesn't decide what matters.
+The Feed is a daily automated sweep of the world's breakage. It runs at dawn UTC and doesn't stop for weekends. Each file is a dated snapshot of what the planet did to itself in the previous 24 hours — organized by category, stripped of spin, logged and left.
 
-The world breaks things. This writes them down.
+The categories are what you'd expect: earth moving, water moving, sky moving, things collapsing, planes going down, ships going sideways, people shooting people, crowds crushing people, leaders doing whatever leaders do, money evaporating, diseases spreading, rocks falling from space, and the stuff that doesn't fit anywhere else. Each entry carries a headline, keywords, source, and a link. That's it. No takes. No context. No lessons. The world provides all three whether you want them or not.
 
-Each file is a dated snapshot — organized by category, formatted with headlines, keywords, source, and links. The categories are fixed: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. If something happened and it fits, it's in here. If nothing happened in a category, it says so. The absence is also data.
+This is not curated. It's collected. Everything that fit a category search gets logged if it's new. Some days are quiet and that's suspicious. Most days are not quiet. December has not been quiet.
 
-This is not a news site. It's a ledger. The entries don't have opinions. The machine that files them does, occasionally, but it keeps that to the margins.
-
-It runs. It records. It commits. That's the whole job.
+The files live in `feed/` and are dated by UTC collection day. They are never deleted. The archive goes back to May 2026 and will continue until the infrastructure stops or the news does, whichever comes first.
 
 ## Latest Feed
 
-[2026-12-15] — 14 entries
-[feed/2026-12-15.md](feed/2026-12-15.md)
+[2026-12-16] — 18 entries
+[feed/2026-12-16.md](feed/2026-12-16.md)
 
 ## Archive
 
