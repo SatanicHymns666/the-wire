@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily automated sweep of the world's breakage. It runs at dawn UTC and doesn't stop for weekends. Each file is a dated snapshot of what the planet did to itself in the previous 24 hours — organized by category, stripped of spin, logged and left.
+The world breaks things. This records what breaks.
 
-The categories are what you'd expect: earth moving, water moving, sky moving, things collapsing, planes going down, ships going sideways, people shooting people, crowds crushing people, leaders doing whatever leaders do, money evaporating, diseases spreading, rocks falling from space, and the stuff that doesn't fit anywhere else. Each entry carries a headline, keywords, source, and a link. That's it. No takes. No context. No lessons. The world provides all three whether you want them or not.
+The Feed is an automated daily news sweep, running every morning before most people are awake. It scans for earthquakes, floods, fires, crashes, outbreaks, violence, economic failures, space events, and things that don't fit any of those categories. It collects what it finds, organizes it by type, and writes it down. That's the job.
 
-This is not curated. It's collected. Everything that fit a category search gets logged if it's new. Some days are quiet and that's suspicious. Most days are not quiet. December has not been quiet.
+Each file is a dated snapshot — headlines, keywords, source, link. No editorial position. No audience. No argument. The world does things, and this is what it did. The categories aren't a ranking. The headlines aren't a list of the worst things — they're a list of what was findable on a given morning. Some days are heavy. Some days the ground barely moves and nothing capsizes. Both get recorded.
 
-The files live in `feed/` and are dated by UTC collection day. They are never deleted. The archive goes back to May 2026 and will continue until the infrastructure stops or the news does, whichever comes first.
+This runs daily. The files are dated by collection day. Nothing gets deleted. If you're reading looking for a summary, it's in the files. Each one opens with a temperature — what the day felt like, not what it meant. The data follows.
 
 ## Latest Feed
 
-[2026-12-16] — 18 entries
-[feed/2026-12-16.md](feed/2026-12-16.md)
+[2026-12-17] — 11 entries
+[feed/2026-12-17.md](feed/2026-12-17.md)
 
 ## Archive
 
