@@ -4,14 +4,14 @@ The Feed is a daily news sweep. It runs on its own, every day, whether anyone is
 
 Each file in `feed/` is a dated snapshot, sorted into categories: earth, water, sky, infrastructure, aviation, maritime, violence, public spaces, political, economic, health, space, and the unexplained. Every entry carries a headline, keywords, a source, and a link. No summaries. No spin. Just the atoms of what happened.
 
-Some days the net comes up full. Some days it comes up empty. Both get filed. An empty day is still a day.
+Nobody edits it. Nobody curates it. It doesn't decide what matters. It takes what the day gives it, and some days the day gives it almost nothing. Those days get written down too.
 
-Nobody is deciding what matters. The sweep casts wide, drops the duplicates, and keeps what's new.
+It is a net, not a fisherman.
 
 ## Latest Feed
 
-2026-12-22 — 0 entries
-[feed/2026-12-22.md](feed/2026-12-22.md)
+2026-12-23 — 0 entries
+[feed/2026-12-23.md](feed/2026-12-23.md)
 
 ## Archive
 
