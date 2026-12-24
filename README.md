@@ -10,8 +10,8 @@ It is a net, not a fisherman.
 
 ## Latest Feed
 
-2026-12-23 — 0 entries
-[feed/2026-12-23.md](feed/2026-12-23.md)
+2026-12-24 — 0 entries
+[feed/2026-12-24.md](feed/2026-12-24.md)
 
 ## Archive
 
