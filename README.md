@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily automated news sweep. It collects. It organizes. It records. The world breaks things and The Feed writes it down.
+The Feed is a daily automated news sweep. Every day it goes out, reads the wire, and writes down what the world broke overnight. Earthquakes, floods, collapses, crashes, shootings, markets, outbreaks, things in the sky. No filter for relevance. Relevance is somebody else's job.
 
-Every day a scheduled job runs a long list of searches and pulls from a handful of direct sources: earthquake feeds, weather alerts, outbreak notices, world headlines. Nothing is filtered for relevance. Nobody here knows what matters. That's not the job.
+It collects. It organizes. It records. That's it. Nobody is typing this by hand and nobody is deciding what matters. The world breaks things, and The Feed writes it down.
 
-Each file in the archive is a dated snapshot. It's organized by category, from Earth to Unexplained. Every entry has a headline, keywords, a source, and a link. The data stays clean so other things can read it. The links do the talking.
+Each file is a dated snapshot, sorted into categories. Every entry carries a headline, a set of keywords, the source, and a link. The data blocks are clean and machine-readable. Anything with a pulse lives outside them.
 
-It runs on its own. No editor, no coffee, no weekends. It will not comfort you.
+It is not polite and it does not comfort. It runs again tomorrow.
 
 ## Latest Feed
 
-2026-12-28 — 47 entries
-[feed/2026-12-28.md](feed/2026-12-28.md)
+2026-12-29 — 51 entries
+[feed/2026-12-29.md](feed/2026-12-29.md)
 
 ## Archive
 
