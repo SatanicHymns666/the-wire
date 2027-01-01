@@ -1,17 +1,17 @@
 # The Feed
 
-The Feed is a daily news sweep. It collects. It organizes. It records. The world breaks things and The Feed writes it down.
+The Feed is a daily automated news sweep. It collects. It organizes. It records. The world breaks things and The Feed writes them down, without opinion and without a seat at the table.
 
-It is an automated system. It runs every day without anyone pressing a button and without anyone's permission. It searches wide, filters nothing for relevance, and files what it finds.
+It runs on its own, every day, with nobody watching. Each run searches a fixed list of categories, pulls a set of direct sources, drops what's already been filed, and commits the result.
 
-Each file in the `feed/` directory is a dated snapshot, sorted into categories — Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. Every entry carries a headline, keywords, a source, and a link. The data blocks are clean so other things can read them. The commentary lives between the sections.
+Every file in `feed/` is a dated snapshot. Each one is organized by category: Earth, Water, Sky, Infrastructure, Aviation, Maritime, Violence, Public Spaces, Political, Economic, Health, Space, Unexplained. Each entry carries a headline, keywords, source, and a link. That's it. No graphic detail. The links can speak for themselves.
 
-No spin. No fixing. Just the record.
+It isn't a prediction. It isn't a product. It's a record.
 
 ## Latest Feed
 
-2026-12-31 — 65 entries
-[feed/2026-12-31.md](feed/2026-12-31.md)
+2027-01-01 — 21 entries
+[feed/2027-01-01.md](feed/2027-01-01.md)
 
 ## Archive
 
